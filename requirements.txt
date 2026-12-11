@@ -3,4 +3,5 @@ google-genai
 pandas
 reportlab
 Pillow
+python-dotenv
 python-docx
